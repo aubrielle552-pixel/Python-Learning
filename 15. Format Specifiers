@@ -1,0 +1,81 @@
+# format specifiers = {value:flags} format a value base on what 
+#                               flags are inserted
+
+# .(number)f = round to that many decimal places (fixed point)
+# :(number) = allocate that many spaces
+# :03 = allocate and zero pad that many spaces
+# :< = left justify 
+# :> = right justify
+# :^ = center align
+# :+ = use a plus sign to indicate positive value
+# := = place sign to leftmost position
+# :  = inset a space before positive numbers
+# :, = comma seperator
+
+price1 = 3.14159
+
+
+print(f"Price 1 is ${price1:.3f}") 
+print()
+
+print(f"Price 1 is ${price1:10}")
+print(f"Price 1 is ${price1:010}")
+print()
+
+print(f"Price 1 is ${price1:<10}")
+print(f"Price 1 is ${price1:>10}")
+print(f"Price 1 is ${price1:^10}")
+print()
+
+price2 = -987.65
+print(f"Price 1 is ${price1:+}")
+print(f"Price 2 is ${price2:+}")
+print()
+
+price3 = 3000.14159
+print(f"Price 3 is ${price3:+,.3f}")
+print(f"Price 3 is ${price3:^15,.4f}")
+print()
+print()
+print()
+print("_____________________________")
+print()
+
+
+# Personal Application: Match Stats 
+round_num = 4
+
+player_1 = input("Enter Player 1 Name: ")
+score_1 = int(input("Enter Player 1 Score: "))
+acc_1 = float(input("Enter Player 1 Accuracy: "))
+
+player_2 = input("Enter Player 2 Name: ")
+score_2 = int(input("Enter Player 2 Score: "))
+acc_2 = float(input("Enter Player 2 Accuracy: "))
+
+
+print(f"Round Number: {round_num:03}")
+print(f"Player 1: {player_1:<10}")
+print(f"Player 1 Score: {score_1:>6,}")
+print(f"Player 1 Accuracy: {acc_1:.2f}")
+
+print()
+
+print(f"Player 2: {player_2:<10}")
+print(f"Player 2 Score: {score_2:>,}")
+print(f"Player 2 Accuracy: {acc_2:.2f}")
+print()
+
+if score_1 > score_2:
+    score_diff = score_1 - score_2
+    winner = player_1
+elif score_1 < score_2:
+    score_diff = score_2 - score_1
+    winner = player_2
+else:
+    score_diff = 0
+    winner = "Tie"
+print(f"Score Difference: {score_diff:+}")
+print(f"Winner: {winner}!")
+
+
