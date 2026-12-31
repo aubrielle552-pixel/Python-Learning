@@ -28,7 +28,7 @@ for collection in groceries:
         print(food, end=" ")
     print()
 
-# 2 Demensional Keypad
+# Two-Dimensional Keypad
 num_pad = ((1, 2, 3),
            (4, 5, 6),
            (7, 8, 9),
