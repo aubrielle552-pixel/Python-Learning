@@ -1,0 +1,95 @@
+# collection = single "variable" used to store multiple values
+# List  = [] ordered and changeable. Duplicates OK
+# Set   = {} unordered and immutable, but Add/Remove OK. NO duplicates
+# Tuple = () ordered and unchangeable. Duplicates OK. FASTER
+
+fruits = ["apple", "orange", "banana", "lime"]
+print(fruits)
+print(fruits[2])
+print(fruits[0:3])
+print(fruits[::2])
+print(fruits[::-1])
+
+for fruit in fruits:
+    print(fruit)
+
+# print(dir(fruits))
+# print(help(fruits))
+print(len(fruits))
+
+print("apple" in fruits)
+print("pineapple" in fruits)
+
+fruits[0] = "mango"
+for fruit in fruits:
+    print(fruit)
+
+fruits.append("pineapple")
+fruits.remove("orange")
+print(fruits)
+
+fruits.insert(1, "strawberry")
+print(fruits)
+
+fruits.sort()
+print(fruits)
+fruits.reverse()
+print(fruits)
+
+fruits.clear()
+print(fruits)
+
+fruits.append("apple")
+fruits.append("orange")
+fruits.append("banana")
+fruits.append("lime")
+print()
+print(fruits)
+
+print(fruits.index("apple"))
+
+print(fruits.count("banana"))
+print(fruits.count("grapes"))
+
+removed_fruit = fruits.pop(2)
+fruits.insert(2, removed_fruit)
+
+print()
+print()
+print("___________________________")
+print()
+print()
+
+vegetables = {"cabbage", "beans", "lettuce", "carrots"}
+print(vegetables)
+# print(dir(vegetables))
+# print(help(vegetables))
+
+# You cannot use indexing on a set
+
+vegetables.add("onion")
+vegetables.remove("beans")
+
+vegetables.pop()
+
+vegetables.clear()
+
+vegetables = {"cabbage", "beans", "lettuce", "carrots"}
+print("carrots" in vegetables)
+vegetables.add("cabbage") 
+print(vegetables)
+      
+print()
+print()
+print("___________________________")
+print()
+print()
+
+traffic_lights = ("red", "yellow", "green")
+print(traffic_lights)
+# print(dir(traffic_lights))
+# print(help(traffic_lights))
+print(len(traffic_lights))
+print("red" in traffic_lights)
+print(traffic_lights.index("green"))
+print(traffic_lights.count("yellow"))
