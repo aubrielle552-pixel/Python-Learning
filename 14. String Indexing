@@ -20,3 +20,4 @@ print(f"XXXX-XXXX-XXXX-{last_digits}") # prints the last 4 digits of the credit 
 
 credit_number = credit_number[::-1] # reverses the string
 print(credit_number)
+
