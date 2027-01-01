@@ -1,0 +1,38 @@
+# dictionary = a collection of {key:value} pairs
+#              ordered and changeable. No duplciates
+capitals = {"USA": "Washington D.C.",
+            "India": "New Delhi",
+            "China": "Beijing",
+            "Russia": "Moscow"}
+# print(dir(capitals))
+# print(help(capitals))
+print(capitals.get("USA"))
+
+if capitals.get("India"):
+    print("That capital exists")
+else:
+    print("That capital doesn't exist")
+
+capitals.update({"Germany": "Berlin"})
+
+# capitals.pop("China") Removes specifically China
+# capitals.popitem() Removes the last element
+
+keys = capitals.keys()
+# print(keys)
+for key in capitals.keys():
+    print(key, end= " ")
+
+print()
+
+values = capitals.values()
+# print(values)
+for value in capitals.values():
+    print(value, end=" ")
+print()
+print()
+
+items = capitals.items()
+print(items)
+for key, value in capitals.items():
+    print(f"{key}: {value}")
